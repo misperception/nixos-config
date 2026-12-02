@@ -3,13 +3,14 @@
   self,
   ...
 }: {
-  flake.nixosConfigurations.misper-laptop = inputs.nixpkgs.lib.nixosSystem {
+  flake.nixosConfigurations.misper-laptop = inputs.nixpkgs.lib.nixosSystem rec {
     system = "x86_64-linux";
     modules = [
       self.nixosModules.customOptions
       self.nixosModules.misper-laptop
       self.nixosModules.homeManager
       inputs.catppuccin.nixosModules.catppuccin
+      {nixpkgs.overlays = [(final: prev: {catppuccin-wallpapers = inputs.catppuccin-wallpapers.packages.${system}.default;})];}
     ];
   };
 

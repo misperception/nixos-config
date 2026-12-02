@@ -56,6 +56,8 @@
       };
     };
 
+    # Add symlink to wallpapers
+    home.file.".wallpapers".source = pkgs.catppuccin-wallpapers.outPath;
     home.pointerCursor.enable = true;
 
     # Configure VSCodium

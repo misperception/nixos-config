@@ -2,7 +2,6 @@
   flake.homeModules.misper-pc = {pkgs, ...}: {
     home.username = "misper";
     home.homeDirectory = "/home/misper";
-
     home.stateVersion = "24.05";
 
     imports = [
@@ -24,6 +23,9 @@
     };
 
     home.pointerCursor.enable = true;
+
+    # Add symlink to wallpapers
+    home.file.".wallpapers".source = pkgs.catppuccin-wallpapers.outPath;
 
     # Configure VSCodium
     programs.vscodium = {

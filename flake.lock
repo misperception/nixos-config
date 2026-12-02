@@ -40,6 +40,26 @@
         "type": "github"
       }
     },
+    "catppuccin-wallpapers": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796252104,
+        "narHash": "sha256-zpeDPI0CsyPJXGI1YMKr73EEtVKkhpFt5vE2bw3y1yE=",
+        "owner": "misperception",
+        "repo": "catppuccin-wallpapers",
+        "rev": "bb1fcc3a88b8787dd08807a625dbb99ee947c8c2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "misperception",
+        "repo": "catppuccin-wallpapers",
+        "type": "github"
+      }
+    },
     "flake-parts": {
       "inputs": {
         "nixpkgs-lib": "nixpkgs-lib"
@@ -195,6 +215,7 @@
       "inputs": {
         "agenix": "agenix",
         "catppuccin": "catppuccin",
+        "catppuccin-wallpapers": "catppuccin-wallpapers",
         "flake-parts": "flake-parts",
         "github-nix-ci": "github-nix-ci",
         "home-manager": "home-manager",

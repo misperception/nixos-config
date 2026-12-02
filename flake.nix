@@ -8,6 +8,10 @@
       url = "github:catppuccin/nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    catppuccin-wallpapers = {
+      url = "github:misperception/catppuccin-wallpapers";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     flake-parts.url = "github:hercules-ci/flake-parts";
     github-nix-ci.url = "github:juspay/github-nix-ci";
     home-manager = {

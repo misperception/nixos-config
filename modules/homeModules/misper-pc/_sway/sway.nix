@@ -3,7 +3,6 @@
   pkgs,
   ...
 }: {
-  home.file.".wallpapers".source = ./wallpapers;
   wayland.windowManager.sway = {
     enable = true;
     package = pkgs.swayfx;
