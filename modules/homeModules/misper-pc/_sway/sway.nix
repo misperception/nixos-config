@@ -3,10 +3,15 @@
   pkgs,
   ...
 }: {
+  wayland.systemd.target = "sway-session.target";
   wayland.windowManager.sway = {
     enable = true;
     package = pkgs.swayfx;
     checkConfig = false;
+    systemd = {
+      enable = true;
+      xdgAutostart = true;
+    };
     config = rec {
       modifier = "Mod4";
       terminal = "kitty";
@@ -91,7 +96,6 @@
       startup = [
         {command = "exec vesktop";}
         {command = "exec steam";}
-        {command = "systemctl --user restart awww swayosd";}
       ];
       gaps = {
         outer = 20;
