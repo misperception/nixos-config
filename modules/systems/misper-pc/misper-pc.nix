@@ -11,7 +11,15 @@
       self.nixosModules.misper-pc
       self.nixosModules.homeManager
       inputs.catppuccin.nixosModules.catppuccin
-      {nixpkgs.overlays = [(final: prev: {catppuccin-wallpapers = inputs.catppuccin-wallpapers.packages.${system}.default;})];}
+      {
+        nixpkgs.overlays = [
+          (final: prev: {
+            catppuccin-wallpapers = inputs.catppuccin-wallpapers.packages.${system}.default.override {
+              flavors = ["mocha"];
+            };
+          })
+        ];
+      }
     ];
   };
 
@@ -30,6 +38,7 @@
       ./hardware-configuration.nix
     ];
 
+    nixpkgs.config.permittedInsecurePackages = ["clion-2026.2.4.1"];
     home-manager.users.misper = self.homeModules.misper-pc;
 
     fileSystems = {

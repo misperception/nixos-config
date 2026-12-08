@@ -1,7 +1,15 @@
-# Will obviously change this to something that respects the dendritic pattern
-# + I will probably publish my sway config as its own flake in the future
-{
+{inputs, ...}: {
   flake.homeModules.misper-pc = {
-    imports = [./_sway];
+    imports = [inputs.catppuccin-swayfx.homeModules.default];
+    catppuccin-swayfx = {
+      enable = true;
+      swayfx.displays = {
+        DP-1 = {
+          mode = "1920x1080@200.000Hz";
+          adaptive_sync = "on";
+          render_bit_depth = "10";
+        };
+      };
+    };
   };
 }

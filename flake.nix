@@ -8,6 +8,14 @@
       url = "github:catppuccin/nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    catppuccin-swayfx = {
+      url = "github:misperception/catppuccin-swayfx";
+      inputs = {
+        flake-parts.follows = "flake-parts";
+        import-tree.follows = "import-tree";
+        home-manager.follows = "home-manager";
+      };
+    };
     catppuccin-wallpapers = {
       url = "github:misperception/catppuccin-wallpapers";
       inputs.nixpkgs.follows = "nixpkgs";

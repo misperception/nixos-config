@@ -1,5 +1,9 @@
 {inputs, ...}: {
-  flake.homeModules.misper-pc = {pkgs, ...}: {
+  flake.homeModules.misper-pc = {
+    pkgs,
+    osConfig,
+    ...
+  }: {
     home.username = "misper";
     home.homeDirectory = "/home/misper";
     home.stateVersion = "24.05";
@@ -11,15 +15,16 @@
 
     # Catppuccin configuration
     catppuccin = {
-      enable = true;
-      autoEnable = true;
-      flavor = "mocha";
-      accent = "mauve";
+      inherit (osConfig.catppuccin) enable autoEnable flavor accent;
       cursors = {
         enable = true;
         flavor = "mocha";
         accent = "light";
       };
+    };
+
+    home.keyboard = {
+      inherit (osConfig.services.xserver.xkb) layout variant;
     };
 
     home.pointerCursor.enable = true;

@@ -40,6 +40,32 @@
         "type": "github"
       }
     },
+    "catppuccin-swayfx": {
+      "inputs": {
+        "flake-parts": [
+          "flake-parts"
+        ],
+        "home-manager": [
+          "home-manager"
+        ],
+        "import-tree": [
+          "import-tree"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796746310,
+        "narHash": "sha256-n6c3HYBjNYTyqF5cFxAgE1NwkLChKTLgzfn5XTjTPqc=",
+        "owner": "misperception",
+        "repo": "catppuccin-swayfx",
+        "rev": "973251a3ce6ff9fd56ac64f86b2597847e65dc0d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "misperception",
+        "repo": "catppuccin-swayfx",
+        "type": "github"
+      }
+    },
     "catppuccin-wallpapers": {
       "inputs": {
         "nixpkgs": [
@@ -215,6 +241,7 @@
       "inputs": {
         "agenix": "agenix",
         "catppuccin": "catppuccin",
+        "catppuccin-swayfx": "catppuccin-swayfx",
         "catppuccin-wallpapers": "catppuccin-wallpapers",
         "flake-parts": "flake-parts",
         "github-nix-ci": "github-nix-ci",

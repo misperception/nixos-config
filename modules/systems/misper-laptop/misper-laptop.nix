@@ -10,7 +10,15 @@
       self.nixosModules.misper-laptop
       self.nixosModules.homeManager
       inputs.catppuccin.nixosModules.catppuccin
-      {nixpkgs.overlays = [(final: prev: {catppuccin-wallpapers = inputs.catppuccin-wallpapers.packages.${system}.default;})];}
+      {
+        nixpkgs.overlays = [
+          (final: prev: {
+            catppuccin-wallpapers = inputs.catppuccin-wallpapers.packages.${system}.default.override {
+              flavors = ["mocha"];
+            };
+          })
+        ];
+      }
     ];
   };
 
