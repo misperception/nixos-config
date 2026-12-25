@@ -47,7 +47,6 @@
         "editor.semanticHighlighting.enabled" = true;
         "terminal.integrated.minimumContrastRatio" = 1;
         "window.titleBarStyle" = "custom";
-        "workbench.colorTheme" = "Catppuccin Mocha";
         "editor.fontFamily" = "'JetBrainsMono Nerd Font', 'monospace', 'monospace'";
         "files.autoSave" = "on";
       };
@@ -56,6 +55,7 @@
     # Enable Ablaze Floorp
     programs.floorp = {
       enable = true;
+      package = pkgs.floorp;
     };
 
     # Configure NeoVim

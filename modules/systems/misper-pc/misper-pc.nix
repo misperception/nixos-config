@@ -14,6 +14,7 @@
       {
         nixpkgs.overlays = [
           (final: prev: {
+            floorp = inputs.floorp.packages.${system}.default;
             catppuccin-wallpapers = inputs.catppuccin-wallpapers.packages.${system}.default.override {
               flavors = ["mocha"];
             };

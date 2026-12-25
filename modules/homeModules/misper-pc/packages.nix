@@ -41,6 +41,7 @@
     services.flatpak = {
       enable = true;
       packages = [
+        "com.usebottles.bottles"
         "com.github.tchx84.Flatseal"
         "org.vinegarhq.Sober"
       ];
